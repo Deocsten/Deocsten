@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "potentialfunicular",
+    "name": "Potential Funicular Client",
+    "description": "A customizable, client-side Minecraft 1.8.9 experience.",
+    "version": "${version}",
+    "mcversion": "1.8.9",
+    "clientSideOnly": true
+  }
+]
